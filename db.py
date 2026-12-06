@@ -9,7 +9,7 @@ def get_connection():
         #OPENS CONNECTION TO APP DB
         host=os.getenv('PGHOST', 'localhost'),
         port=os.getenv('PGPORT', '5432'),
-        user=os.getenv('PGPASSWORD'),
+        user=os.getenv('PGPUSER'),
         row_factory=dict_row
     )
 def run_sql_file(path):
