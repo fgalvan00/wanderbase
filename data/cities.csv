@@ -1,0 +1,107 @@
+city, country_code, latitude, longtitude
+Dublin,IE,53.3498,-6.2603
+Cork,IE,51.8985,-8.4756
+Limerick,IE,52.6638,-8.6267
+Galway,IE,53.2707,-9.0568
+Paris,FR,48.8566,2.3522
+Marseille,FR,43.2965,5.3698
+Lyon,FR,45.7640,4.8357
+Toulouse,FR,43.6047,1.4442
+Madrid,ES,40.4168,-3.7038
+Barcelona,ES,41.3851,2.1734
+Valencia,ES,39.4699,-0.3763
+Seville,ES,37.3891,-5.9845
+Lisbon,PT,38.7223,-9.1393
+Porto,PT,41.1579,-8.6291
+Braga,PT,41.5454,-8.4265
+Coimbra,PT,40.2033,-8.4103
+Rome,IT,41.9028,12.4964
+Milan,IT,45.4642,9.1900
+Naples,IT,40.8518,14.2681
+Turin,IT,45.0703,7.6869
+Berlin,DE,52.5200,13.4050
+Hamburg,DE,53.5511,9.9937
+Munich,DE,48.1351,11.5820
+Cologne,DE,50.9375,6.9603
+Amsterdam,NL,52.3676,4.9041
+Rotterdam,NL,51.9244,4.4777
+The Hague,NL,52.0705,4.3007
+Utrecht,NL,52.0907,5.1214
+Brussels,BE,50.8503,4.3517
+Antwerp,BE,51.2194,4.4025
+Ghent,BE,51.0543,3.7174
+Charleroi,BE,50.4108,4.4446
+Luxembourg City,LU,49.6116,6.1319
+Esch-sur-Alzette,LU,49.4958,5.9806
+Differdange,LU,49.5242,5.8914
+Dudelange,LU,49.4806,6.0875
+Zurich,CH,47.3769,8.5417
+Geneva,CH,46.2044,6.1432
+Basel,CH,47.5596,7.5886
+Lausanne,CH,46.5197,6.6323
+Vienna,AT,48.2082,16.3738
+Graz,AT,47.0707,15.4395
+Linz,AT,48.3069,14.2858
+Salzburg,AT,47.8095,13.0550
+Copenhagen,DK,55.6761,12.5683
+Aarhus,DK,56.1629,10.2039
+Odense,DK,55.4038,10.4024
+Aalborg,DK,57.0488,9.9217
+Oslo,NO,59.9139,10.7522
+Bergen,NO,60.3913,5.3221
+Trondheim,NO,63.4305,10.3951
+Stavanger,NO,58.9700,5.7331
+Stockholm,SE,59.3293,18.0686
+Gothenburg,SE,57.7089,11.9746
+Malmo,SE,55.6050,13.0038
+Uppsala,SE,59.8586,17.6389
+Reykjavik,IS,64.1466,-21.9426
+Kopavogur,IS,64.1100,-21.9100
+Hafnarfjordur,IS,64.0671,-21.9377
+Akureyri,IS,65.6835,-18.0878
+Monaco,MC,43.7384,7.4246
+Monte Carlo,MC,43.7396,7.4270
+La Condamine,MC,43.7347,7.4200
+Fontvieille,MC,43.7278,7.4156
+New York,US,40.7128,-74.0060
+Los Angeles,US,34.0522,-118.2437
+Chicago,US,41.8781,-87.6298
+Houston,US,29.7604,-95.3698
+Toronto,CA,43.6532,-79.3832
+Montreal,CA,45.5019,-73.5674
+Calgary,CA,51.0447,-114.0719
+Ottawa,CA,45.4215,-75.6972
+London,GB,51.5074,-0.1278
+Birmingham,GB,52.4862,-1.8904
+Glasgow,GB,55.8642,-4.2518
+Leeds,GB,53.8008,-1.5491
+Mexico City,MX,19.4326,-99.1332
+Guadalajara,MX,20.6597,-103.3496
+Monterrey,MX,25.6866,-100.3161
+Puebla,MX,19.0414,-98.2063
+city,country_code,latitude,longitude
+Philadelphia,US,39.9526,-75.1652
+Phoenix,US,33.4484,-112.0740
+San Antonio,US,29.4241,-98.4936
+Edmonton,CA,53.5461,-113.4938
+Winnipeg,CA,49.8951,-97.1384
+Quebec City,CA,46.8139,-71.2080
+Tijuana,MX,32.5149,-117.0382
+Leon,MX,21.1219,-101.6826
+Merida,MX,20.9674,-89.5926
+Frankfurt,DE,50.1109,8.6821
+Stuttgart,DE,48.7758,9.1829
+Dusseldorf,DE,51.2277,6.7735
+Florence,IT,43.7696,11.2558
+Bologna,IT,44.4949,11.3426
+Palermo,IT,38.1157,13.3615
+city,country_code,latitude,longitude
+San Diego,US,32.7157,-117.1611
+Dallas,US,32.7767,-96.7970
+Seattle,US,47.6062,-122.3321
+Nice,FR,43.7102,7.2620
+Bordeaux,FR,44.8378,-0.5792
+Lille,FR,50.6292,3.0573
+Liverpool,GB,53.4084,-2.9916
+Edinburgh,GB,55.9533,-3.1883
+Manchester,GB,53.4808,-2.2426
