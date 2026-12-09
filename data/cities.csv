@@ -1,4 +1,4 @@
-city, country_code, latitude, longtitude
+city,country_code,latitude,longitude
 Dublin,IE,53.3498,-6.2603
 Cork,IE,51.8985,-8.4756
 Limerick,IE,52.6638,-8.6267
@@ -79,7 +79,6 @@ Mexico City,MX,19.4326,-99.1332
 Guadalajara,MX,20.6597,-103.3496
 Monterrey,MX,25.6866,-100.3161
 Puebla,MX,19.0414,-98.2063
-city,country_code,latitude,longitude
 Philadelphia,US,39.9526,-75.1652
 Phoenix,US,33.4484,-112.0740
 San Antonio,US,29.4241,-98.4936
@@ -95,7 +94,6 @@ Dusseldorf,DE,51.2277,6.7735
 Florence,IT,43.7696,11.2558
 Bologna,IT,44.4949,11.3426
 Palermo,IT,38.1157,13.3615
-city,country_code,latitude,longitude
 San Diego,US,32.7157,-117.1611
 Dallas,US,32.7767,-96.7970
 Seattle,US,47.6062,-122.3321
